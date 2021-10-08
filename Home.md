@@ -30,5 +30,11 @@ Reactベースの SSG なフレームワーク。
 - [Webサイト高速化のための　静的サイトジェネレーター活用入門](https://book.mynavi.jp/ec/products/detail/id=115483)
 - [Gatsby入門](https://zenn.dev/tomokiya/books/4b13342f6d878b93e06c) ネット上で公開されている！多謝。
 ## contentful
-
+コンテンツ管理のHeadlessCMS　というものらしい。
 - [contentful 本家](https://www.contentful.com/)
+
+## Netlify
+静的Webサイトのためのホスティングサービス。無料枠がある。
+- [Netlify 本家](https://www.netlify.com/)
+^ [Netlifyで静的サイトのホスティングをする](https://qiita.com/sugo/items/2ee64887d682b0dae635)
+- [Netlifyに7ドル支払った話（GitHub ActionsでNetlifyにデプロイする）](https://blog.70-10.net/2020/05/31/github-actions-deploy-netlify/)
