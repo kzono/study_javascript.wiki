@@ -2,9 +2,16 @@ Welcome to the study_javascript wiki!
 
 # 学習項目
 
-# 基本文法
-## 文字列の表示
-## 入力フォーム
-## リストボックス
-## ボタン
-## ラジオボタン
+# typescript
+現状でよく使われているのは JavaScript だが、高品質なソフトウェアを目指すならば TypeScript を使うべき。大規模になると型チェックのありがたみがわかるはず。
+
+# reactベースの　Webアプリケーションフレームワーク
+- [Next.js と Gatsby の比較](https://gotohayato.com/content/511/)
+- [Next.jsはGatsby.jsを倒さない](https://zenn.dev/tronperidot/articles/d6e2132367e0445b0536)
+- [【JS】ブログをGatsby.jsからNext.jsに移行して良かった事と悪かった事](https://jsnotice.com/posts/2021-01-24/)
+- [Next.jsとGatsbyを比較](https://cheezblog.netlify.app/article/oeui4ddaa2jrnuumwadxp/)
+
+## next.js
+Reactベースの Web Application Framework。 SSR(Server Side Rendering) , SSG(Static Site Generation) の両方に対応。
+## gatsby
+Reactベースの SSG なフレームワーク。
