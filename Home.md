@@ -13,5 +13,15 @@ Welcome to the study_javascript wiki!
 
 ## next.js
 Reactベースの Web Application Framework。 SSR(Server Side Rendering) , SSG(Static Site Generation) の両方に対応。
+-[Next.js 本家(Vircel)](https://nextjs.org/)
+-[Next.jsを使うべき5つの理由 + 実装Tips](https://qiita.com/Yuki_Oshima/items/5c0dfd8f7af8fb76af8f)
+-[Next.js 日本語翻訳プロジェクト](https://nextjs-ja-translation-docs.vercel.app/docs/getting-started)
+-[]()
+
 ## gatsby
 Reactベースの SSG なフレームワーク。
+- [Gatsby 本家](https://www.gatsbyjs.com/)
+- [Reactの最強フレームワークGatsby.jsの良さを伝えたい！！](https://qiita.com/hppRC/items/00739eaf9ae7fc95c1ca)
+- [【Gatsby.js】「ここだけ押さえれば普通に使える」って知識をまとめてみた](https://qiita.com/d0ne1s/items/c3a41236168ede833b85)
+- [基礎から始めるGatsbyJS入門](https://reffect.co.jp/react/gatsby-basic-tutorial-for-beginners)
+
