@@ -17,7 +17,7 @@ Reactベースの Web Application Framework。 SSR(Server Side Rendering) , SSG(
 - [Next.js 本家(Vircel)](https://nextjs.org/)
 - [Next.jsを使うべき5つの理由 + 実装Tips](https://qiita.com/Yuki_Oshima/items/5c0dfd8f7af8fb76af8f)
 - [Next.js 日本語翻訳プロジェクト](https://nextjs-ja-translation-docs.vercel.app/docs/getting-started)
-
+- [React を学びたいなら Next.js チュートリアルがおすすめ。](https://www.ritolab.com/entry/241)
 
 ## gatsby
 Reactベースの SSG なフレームワーク。
