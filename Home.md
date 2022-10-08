@@ -29,7 +29,12 @@ Reactベースの SSG なフレームワーク。
 関連書籍
 - [Webサイト高速化のための　静的サイトジェネレーター活用入門](https://book.mynavi.jp/ec/products/detail/id=115483)
 - [Gatsby入門](https://zenn.dev/tomokiya/books/4b13342f6d878b93e06c) ネット上で公開されている！多謝。
-## contentful
+
+## ヘッドレスCMS
+- [Headless（ヘッドレス） CMSとは？ 代表的な１０のCMS比較！](https://depart-inc.com/blog/blog-20355/)
+- [ヘッドレスCMSのメリットデメリット・比較おすすめ13選まとめ](https://liginc.co.jp/561849)
+
+### contentful
 コンテンツ管理のHeadlessCMS　というものらしい。
 - [contentful 本家](https://www.contentful.com/)
 
