@@ -33,7 +33,13 @@ Reactベースの SSG なフレームワーク。
 コンテンツ管理のHeadlessCMS　というものらしい。
 - [contentful 本家](https://www.contentful.com/)
 
-## Netlify
+## ホスティングサービス
+### firebase
+- [【第1回】 Google の mBaaS 「 Firebase 」とは？【はじめてみよう Firebase】](https://www.topgate.co.jp/firebase01-what-is-firebase)
+### AWS Amplify
+- [AWS Amplifyとは何か？利点や特徴についてもあわせて解説](https://www.yume-tec.co.jp/column/awsengineer/4597)
+- [個人的に思うAWS Amplifyのいいところ、いまいちなところ](https://www.keisuke69.net/entry/2022/03/15/000020)
+### Netlify
 静的Webサイトのためのホスティングサービス。無料枠がある。
 - [Netlify 本家](https://www.netlify.com/)
 ^ [Netlifyで静的サイトのホスティングをする](https://qiita.com/sugo/items/2ee64887d682b0dae635)
