@@ -14,9 +14,14 @@ next.js より高速らしいもの。
 - MDN [Svelte をはじめる](https://developer.mozilla.org/ja/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started)
 - [SVELTE](https://svelte.jp/)
 ### sveltekit
+- [SvelteKit](https://kit.svelte.jp/)
+-[SvelteKit + Svelte を1年間くらい使ってみた知見など](https://blog.kinto-technologies.com/posts/2022_09_06_svelte_newpost/)
+-[ 【SvelteKit入門】初めてSvelteKitを使い始めた人のための基礎講座](https://reffect.co.jp/svelte/sveltekit)
 
 ## solid.js
-
+-[SOLID JS](https://www.solidjs.com/)
+-[次世代のReact？ Solid.jsについて](https://zenn.dev/nicky/articles/754f0ca74c887a)
+-[SolidJSに入門してみた](https://dev.classmethod.jp/articles/solidjs-tutorial/)
 
 # reactベースの　Webアプリケーションフレームワーク
 - [Next.js と Gatsby の比較](https://gotohayato.com/content/511/)
