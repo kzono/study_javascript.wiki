@@ -5,6 +5,19 @@ Welcome to the study_javascript wiki!
 # typescript
 現状でよく使われているのは JavaScript だが、高品質なソフトウェアを目指すならば TypeScript を使うべき。大規模になると型チェックのありがたみがわかるはず。
 
+# react より新しく良さげなフロントエンド
+今どきのフロントエンドについて、良さげな比較記事を見つけた。
+- [最近のフロントエンドフレームワークに対する認識とお気持ちの整理](https://lealog.hateblo.jp/entry/2022/11/02/102525)
+
+next.js より高速らしいもの。
+## svelte
+- MDN [Svelte をはじめる](https://developer.mozilla.org/ja/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started)
+- [SVELTE](https://svelte.jp/)
+### sveltekit
+
+## solid.js
+
+
 # reactベースの　Webアプリケーションフレームワーク
 - [Next.js と Gatsby の比較](https://gotohayato.com/content/511/)
 - [Next.jsはGatsby.jsを倒さない](https://zenn.dev/tronperidot/articles/d6e2132367e0445b0536)
