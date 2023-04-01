@@ -52,7 +52,7 @@
 # ビルドツール
 ## turbopack
  Rust で書かれた　Webpack の代わりに使うバンドラー。
--[公式サイト](https://turbo.build/pack)
+- [公式サイト](https://turbo.build/pack)
 
 ## Vite
 
