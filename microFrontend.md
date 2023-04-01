@@ -32,7 +32,10 @@
 - [E2Eテストフレームワークはどれを選べばいいんじゃい！](https://zenn.dev/taiga533/articles/f6e1ef07a8676e)
 - [フロントエンド E2E テスト + MSW (Playwright/Cypress 試行) メモ](https://symthy.hatenablog.com/entry/2022/11/19/152009)]
 ## Cypress
-- []()
+- [公式サイト](https://www.cypress.io/)
 - []()
 ## Playwright
-- []()
+- [公式サイト](https://playwright.dev/)
+- [Playwright を使用してMicrosoft Edgeで自動化とテストを行う](https://learn.microsoft.com/ja-jp/microsoft-edge/playwright/)
+- github [Playwright](https://github.com/microsoft/playwright)
+- [Playwrightを用いてテストを自動化しよう！概要や使い方を解説](https://udemy.benesse.co.jp/development/playwright.html)
