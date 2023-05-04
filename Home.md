@@ -5,7 +5,7 @@ Welcome to the study_javascript wiki!
 # typescript
 現状でよく使われているのは JavaScript だが、高品質なソフトウェアを目指すならば TypeScript を使うべき。大規模になると型チェックのありがたみがわかるはず。
 
-# CSS の発展
+# CSS の拡張
 - [Sass (SCSS/SASS)](https://www.marukin-ad.co.jp/marulog/?p=3346)
 
 # react より新しく良さげなフロントエンド
