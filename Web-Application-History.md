@@ -5,3 +5,6 @@
 - [Webサイト表示の流れをざっくりとまとめた。HTML,CSSからSPA,SSR,SSGまで。](https://tadtadya.com/summary-of-the-web-site-display-process-flow/)
 - [サーバーサイドレンダリング（SSR）が必要な理由まとめ！](https://www.ragate.co.jp/blog/articles/10524)
 - [Webアプリケーション技術スタック比較](https://eldorado-of.info/wiki/research/web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%8A%80%E8%A1%93%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E6%AF%94%E8%BC%83)
+
+# SSG Frameworks
+- [Site Generators](https://jamstack.org/generators/)
