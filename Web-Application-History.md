@@ -22,5 +22,7 @@ SSGだと、記事の追加の際、サイト全体のビルド（HTMLの再生�
 
 管理画面のように、ログインして使用するサービスはユーザごとに表示内容が異なり、SEOの対象外。この場合はSPA(CSR)が良い。
 
+- [SSR/SSG/ISRって何？？ AWSでホストする方法](https://zenn.dev/yoshii0110/articles/4737035121796b)
+
 # SSG Frameworks
 - [Site Generators](https://jamstack.org/generators/)
