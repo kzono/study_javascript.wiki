@@ -24,5 +24,7 @@ SSGだと、記事の追加の際、サイト全体のビルド（HTMLの再生�
 
 - [SSR/SSG/ISRって何？？ AWSでホストする方法](https://zenn.dev/yoshii0110/articles/4737035121796b)
 
+SSR は設計で検討することが多い。ユーザ共通で良い部分とユーザごとに表示を変える部分をしっかり分析する必要がある。共通部分はできればSSGしておくと実行時のサーバ側の負荷が軽くなり、表示速度も早くなる（クライアントサイドのブラウザ側での再描画だけで住むため）。
+
 # SSG Frameworks
 - [Site Generators](https://jamstack.org/generators/)
