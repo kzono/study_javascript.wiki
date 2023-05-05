@@ -6,5 +6,21 @@
 - [サーバーサイドレンダリング（SSR）が必要な理由まとめ！](https://www.ragate.co.jp/blog/articles/10524)
 - [Webアプリケーション技術スタック比較](https://eldorado-of.info/wiki/research/web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%8A%80%E8%A1%93%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E6%AF%94%E8%BC%83)
 
+# SSG,SSR,CSR(SPA)使い分けの指針
+以下の記事が詳しくてわかりやすかった。
+- [SPA, SSG, SSRはどんなアプリケーションに向いている？ （前編）](https://note.com/funteractive_inc/n/n3c7275b11b8d)
+- [SPA, SSG, SSRはどんなアプリケーションに向いている？ （後編）](https://github.com/kzono/study_javascript/wiki/Web-Application-History/_edit)
+
+## 選定のガイドライン
+- ユーザごとに別の内容を表示する必要があるか？すべてのユーザに同じ内容を提供すれば良いのか？
+- 編集してから即時に表示する必要があるのか？
+- SEO が重要か？それともユーザごとの内容であり、SEOの対象外か？
+
+全てのユーザに同じ内容でよく、リアルタイム性も求めないのならば、SSGが良い。事前にHTMLを作成済であるため、表示は早い。静的コンテンツの置き場所だけで良い（AWS S3 など）ので、SSRより安価である。（SSRの場合は動的にHTMLをサーバ側で作成する必要があるため、サーバが必須）
+
+SSGだと、記事の追加の際、サイト全体のビルド（HTMLの再生成）となるため、ビルドに時間がかかる。その対策として、ISR(Incremental Static Regeneration)がある。
+
+管理画面のように、ログインして使用するサービスはユーザごとに表示内容が異なり、SEOの対象外。この場合はSPA(CSR)が良い。
+
 # SSG Frameworks
 - [Site Generators](https://jamstack.org/generators/)
